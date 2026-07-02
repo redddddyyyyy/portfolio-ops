@@ -1,0 +1,30 @@
+# Environments and secrets
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local state
+.portfolio_ops/
+*.sqlite3
+
+# Generated artifacts (keep sanitized demo artifacts only, added explicitly)
+artifacts/*
+!artifacts/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

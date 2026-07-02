@@ -1,0 +1,74 @@
+[
+  {
+    "name": "bst-sync-schemes-hpc",
+    "full_name": "redddddyyyyy/bst-sync-schemes-hpc",
+    "description": "Concurrency/performance benchmarking of BST synchronization schemes in C.",
+    "language": "C",
+    "topics": ["concurrency", "benchmarking", "hpc"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-05-01T00:00:00Z"
+  },
+  {
+    "name": "multispectral-habitat-segmentation",
+    "full_name": "redddddyyyyy/multispectral-habitat-segmentation",
+    "description": "PyTorch semantic segmentation on multispectral imagery.",
+    "language": "Python",
+    "topics": ["pytorch", "segmentation", "computer-vision"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-04-01T00:00:00Z"
+  },
+  {
+    "name": "hybrid-astar-planner",
+    "full_name": "redddddyyyyy/hybrid-astar-planner",
+    "description": "Non-holonomic path planning with ROS 2 integration.",
+    "language": "C++",
+    "topics": ["ros2", "motion-planning", "hybrid-astar"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-06-01T00:00:00Z"
+  },
+  {
+    "name": "campus-risk-cv",
+    "full_name": "redddddyyyyy/campus-risk-cv",
+    "description": "YOLO tracking + homography for pedestrian/vehicle proximity events.",
+    "language": "Python",
+    "topics": ["yolo", "tracking", "computer-vision"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-06-15T00:00:00Z"
+  },
+  {
+    "name": "n8n-job-automation",
+    "full_name": "redddddyyyyy/n8n-job-automation",
+    "description": "Job discovery/scoring/resume-tailoring workflow built on n8n.",
+    "language": "JavaScript",
+    "topics": ["n8n", "automation"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-05-20T00:00:00Z"
+  },
+  {
+    "name": "nl2plan-agent",
+    "full_name": "redddddyyyyy/nl2plan-agent",
+    "description": "Natural-language agent over planning, perception, and manipulation tools.",
+    "language": "Python",
+    "topics": ["agents", "robotics", "planning"],
+    "license": null,
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-06-20T00:00:00Z"
+  }
+]

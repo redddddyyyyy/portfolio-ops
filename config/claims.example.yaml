@@ -1,0 +1,15 @@
+# Claim registry for the semantic review step (Phase 3).
+# Copy to claims.yaml and edit. Each claim ties a public statement to the
+# evidence paths that should support it. The reviewer returns one of:
+# supported | contradicted | insufficient_evidence | manual_review_required
+
+claims:
+  - id: hybrid_astar_rs
+    repo: redddddyyyyy/hybrid-astar-planner
+    public_claim: "Reeds-Shepp analytic expansion"
+    evidence_paths:
+      - src/
+      - README.md
+    verification_questions:
+      - "Is reverse motion actually implemented and tested?"
+      - "Are the claimed path primitives present in code?"

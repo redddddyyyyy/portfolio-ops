@@ -1,0 +1,30 @@
+# Watchlist for the contribution scout (Phase 4).
+# Copy to targets.yaml and edit. Keep the list at 6 repositories or fewer
+# until the ranking is consistently useful (HERMES.md section 6).
+
+repositories:
+  - ros-navigation/navigation2
+  - huggingface/lerobot
+  - carla-simulator/ros-bridge
+  - moveit/moveit2
+
+interests:
+  - ros2
+  - navigation
+  - motion-planning
+  - perception
+  - computer-vision
+  - robotics
+  - c-plus-plus
+  - python
+  - testing
+  - documentation-with-code
+  - performance
+
+avoid:
+  - citizenship-required
+  - security-clearance
+  - unbounded-refactor
+  - abandoned
+  - pure-cosmetic
+  - issue-with-no-reproduction-path

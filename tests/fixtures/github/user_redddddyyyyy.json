@@ -1,0 +1,13 @@
+{
+  "login": "redddddyyyyy",
+  "id": 0,
+  "type": "User",
+  "name": "Rajeev Reddy",
+  "bio": "AI Infrastructure & Robotics Software | ROS 2 | Perception | Data Pipelines | M.S. Robotics, Dec 2026 | Open to FT",
+  "public_repos": 23,
+  "followers": 0,
+  "following": 0,
+  "created_at": "2020-01-01T00:00:00Z",
+  "updated_at": "2026-07-01T00:00:00Z",
+  "_fixture_note": "Sanitized fixture based on the public snapshot recorded in HERMES.md (July 2026). Numeric ids and follower counts are zeroed. Not live data."
+}
